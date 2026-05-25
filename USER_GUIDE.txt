@@ -1,0 +1,581 @@
+═══════════════════════════════════════════════════════════════════════
+             BIBLICAL MAP GENERATOR - COMPLETE USER GUIDE
+                          Version 3.2
+═══════════════════════════════════════════════════════════════════════
+
+WELCOME!
+--------
+This guide will walk you through using the Biblical Map Generator from
+start to finish, even if you've never seen it before.
+
+
+TABLE OF CONTENTS
+-----------------
+1. What This App Does
+2. First Time Setup
+3. Understanding the Interface
+4. Creating Your First Map (Step-by-Step)
+5. All Available Regions
+6. Advanced Features
+7. Tips for Teaching
+8. Troubleshooting
+9. Quick Reference Examples
+
+
+═══════════════════════════════════════════════════════════════════════
+1. WHAT THIS APP DOES
+═══════════════════════════════════════════════════════════════════════
+
+This application creates professional-quality geographical maps for
+biblical history teaching. Unlike Google Maps screenshots, these maps:
+
+✓ Show REAL geography (coastlines, rivers, borders)
+✓ Include only biblical-era cities (no modern clutter)
+✓ Export as high-quality images for PowerPoint
+✓ Let you highlight specific cities for your lesson
+✓ Allow custom markers for events/battles
+
+Perfect for: Sermons, Bible studies, PowerPoint presentations, handouts
+
+
+═══════════════════════════════════════════════════════════════════════
+2. FIRST TIME SETUP
+═══════════════════════════════════════════════════════════════════════
+
+STEP 1: Make sure Python is installed
+--------------------------------------
+Check by opening Command Prompt (Windows) or Terminal (Mac/Linux):
+   python --version
+
+You should see: Python 3.8.x or higher
+
+If not installed:
+   Download from: https://www.python.org/downloads/
+   ⚠️ IMPORTANT: Check "Add Python to PATH" during installation
+
+
+STEP 2: Install required libraries
+-----------------------------------
+Open Command Prompt/Terminal and type:
+
+   pip install matplotlib numpy cartopy
+
+This will take 5-10 minutes. Cartopy is large but essential for real maps.
+
+If Cartopy fails to install:
+   Windows users: Try "conda install -c conda-forge cartopy"
+   Mac/Linux: Make sure you have build tools installed
+
+
+STEP 3: Run the application
+----------------------------
+Navigate to the folder containing biblical_map_generator.py
+
+Then run:
+   python biblical_map_generator.py
+
+A window should open - you're ready to go!
+
+
+═══════════════════════════════════════════════════════════════════════
+3. UNDERSTANDING THE INTERFACE
+═══════════════════════════════════════════════════════════════════════
+
+When you open the app, you'll see TWO PANELS:
+
+LEFT PANEL (Controls)                RIGHT PANEL (Map Preview)
+─────────────────────                ─────────────────────────
+- Region dropdown                     • Your map appears here
+- Map title input                       after clicking "Generate"
+- Cities list (with checkboxes)
+- Display options
+- Custom marker fields
+- Generate button
+- Export buttons (PNG/PDF)
+
+
+LEFT PANEL - DETAILED EXPLANATION:
+───────────────────────────────────
+
+1. REGION DROPDOWN
+   Choose which part of the biblical world to display
+   Examples: "Israel & Palestine", "Greece", "Europe - Paul's Journeys"
+
+2. MAP TITLE
+   Enter a custom title for your map (optional)
+   Example: "Jesus' Ministry in Galilee"
+   If left blank, uses the region name
+
+3. CITIES TO HIGHLIGHT
+   - A scrollable list of all cities in that region
+   - Click once to select a city (it highlights in RED on the map)
+   - Hold Ctrl (Windows) or Cmd (Mac) and click to select multiple
+   - Selected cities appear in RED, others in GRAY
+
+4. "SHOW ALL CITIES (GRAYED OUT)" CHECKBOX
+   ☑ Checked = Show ALL cities (selected in red, others in gray)
+   ☐ Unchecked = Show ONLY selected cities (or blank map if none selected)
+
+5. CUSTOM MARKER
+   Add your own points to the map (battles, events, locations not in the list)
+   - Label: What to call it (e.g., "Battle of Jericho")
+   - Lon: Longitude coordinate (e.g., 35.4444)
+   - Lat: Latitude coordinate (e.g., 31.8667)
+   Click "+ Add Marker" to add it (appears as BLUE STAR)
+
+6. "GENERATE MAP" BUTTON
+   Click this to create the map with your current settings
+
+7. EXPORT BUTTONS
+   - "PNG" = Save as image for PowerPoint (recommended)
+   - "PDF" = Save as PDF for printing/handouts
+
+
+═══════════════════════════════════════════════════════════════════════
+4. CREATING YOUR FIRST MAP (STEP-BY-STEP)
+═══════════════════════════════════════════════════════════════════════
+
+Let's create a map showing the life of Jesus:
+
+STEP 1: Select the Region
+--------------------------
+   Click the dropdown that says "israel_palestine"
+   (This is already selected by default)
+
+STEP 2: Add a Title (Optional)
+-------------------------------
+   In the "Map Title" box, type:
+   Jesus' Early Life
+
+STEP 3: Select Cities to Highlight
+-----------------------------------
+   In the cities list, click on:
+   - Bethlehem (hold Ctrl and click)
+   - Nazareth (hold Ctrl and click)
+   - Capernaum (hold Ctrl and click)
+   - Jerusalem (hold Ctrl and click)
+
+   You should now have 4 cities selected (they'll be highlighted in the list)
+
+STEP 4: Generate the Map
+-------------------------
+   Click the "📍 Generate Map" button
+
+   RESULT: You'll see a real geographical map appear on the right with:
+   - Real coastlines (Mediterranean Sea, Dead Sea, Sea of Galilee)
+   - Rivers (Jordan River)
+   - Land areas (tan/beige color)
+   - Water (blue)
+   - Your 4 selected cities marked in RED
+   - Other cities shown in GRAY
+
+STEP 5: Save the Map
+---------------------
+   Click "💾 PNG"
+   Choose where to save it (Desktop is fine)
+   Name it: jesus_early_life.png
+   Click Save
+
+   NOW: You have a high-quality map ready for PowerPoint!
+
+
+═══════════════════════════════════════════════════════════════════════
+5. ALL AVAILABLE REGIONS
+═══════════════════════════════════════════════════════════════════════
+
+The dropdown includes these regions:
+
+1. ISRAEL_PALESTINE
+   ─────────────────
+   Focus: Ancient Israel/Palestine
+   Cities: Jerusalem, Bethlehem, Nazareth, Capernaum, Jericho, etc.
+   Use for: Life of Jesus, Old Testament prophets, Jewish history
+   Geographic features: Mediterranean Sea, Dead Sea, Sea of Galilee, Jordan River
+
+2. ASIA_MINOR
+   ──────────
+   Focus: Modern-day Turkey
+   Cities: Ephesus, Smyrna, Pergamum, Antioch, Tarsus, etc.
+   Use for: Seven Churches of Revelation, Paul's journeys in Turkey
+   Geographic features: Aegean Sea, Mediterranean, Black Sea
+
+3. ASIA_MINOR_ISRAEL ⭐ NEW
+   ────────────────────────
+   Focus: Both Asia Minor AND Israel in one view
+   Cities: Antioch, Tarsus, Damascus, Jerusalem, Caesarea, etc.
+   Use for: Showing connections between regions, Paul's travels
+   Geographic features: Entire eastern Mediterranean
+
+4. GREECE ⭐ NEW
+   ─────────────
+   Focus: Ancient Greece
+   Cities: Athens, Corinth, Thessalonica, Philippi, Berea, Sparta, etc.
+   Use for: Paul's Greek ministry, teaching Thessalonians/Corinthians
+   Geographic features: Aegean Sea, Greek mainland and islands
+
+5. EUROPE_PAULS_JOURNEY ⭐ NEW
+   ──────────────────────────────
+   Focus: Paul's missionary journeys across Europe
+   Cities: Rome, Athens, Corinth, Thessalonica, Philippi, Ephesus, Malta, etc.
+   Use for: Teaching the book of Acts, Paul's letters
+   Geographic features: Full Mediterranean, Italy, Greece, Turkey
+
+6. MESOPOTAMIA
+   ───────────
+   Focus: Ancient Iraq/Iran region
+   Cities: Babylon, Ur, Nineveh, Haran, Susa, etc.
+   Use for: Abraham's journey, Babylonian exile, Daniel
+   Geographic features: Euphrates River, Tigris River, Persian Gulf
+
+7. EGYPT
+   ─────
+   Focus: Ancient Egypt and Sinai
+   Cities: Memphis, Thebes, Alexandria, Goshen, etc.
+   Use for: Exodus, Joseph's story, flight to Egypt
+   Geographic features: Nile River, Mediterranean, Red Sea
+
+8. ROMAN_EMPIRE ⭐ NEW
+   ──────────────────
+   Focus: Entire Roman Mediterranean world
+   Cities: Rome, Carthage, Athens, Alexandria, Jerusalem, etc.
+   Use for: Big picture of Christianity spreading, Roman context
+   Geographic features: Entire Mediterranean basin
+
+9. MEDITERRANEAN
+   ─────────────
+   Focus: Mediterranean world (smaller than Roman Empire)
+   Cities: Rome, Athens, Jerusalem, Alexandria, Antioch, etc.
+   Use for: General overview of biblical world
+   Geographic features: Mediterranean Sea and surrounding lands
+
+
+═══════════════════════════════════════════════════════════════════════
+6. ADVANCED FEATURES
+═══════════════════════════════════════════════════════════════════════
+
+FEATURE 1: Creating a Blank Map (No Cities)
+────────────────────────────────────────────
+Purpose: Show just the geography, then add cities later in presentation
+
+How to do it:
+1. Select your region
+2. ☐ UNCHECK "Show all cities (grayed out)"
+3. Don't select any cities from the list
+4. Click "Generate Map"
+
+Result: Clean map with just land, water, borders - no city labels
+
+
+FEATURE 2: Adding Custom Markers
+─────────────────────────────────
+Purpose: Mark locations not in the city list (battles, events, etc.)
+
+How to find coordinates:
+1. Go to Google Maps (maps.google.com)
+2. Right-click on the location
+3. Click the coordinates that appear (e.g., 35.4444, 31.8667)
+4. First number = Latitude, Second = Longitude
+
+How to add to map:
+1. Enter a label (e.g., "Mount Sinai")
+2. Enter Longitude (e.g., 35.4444)
+3. Enter Latitude (e.g., 31.8667)
+4. Click "+ Add Marker"
+5. Generate map - marker appears as BLUE STAR
+
+Examples:
+- Mount Sinai: Lon 34.0, Lat 28.5
+- Red Sea Crossing: Lon 32.6, Lat 29.9
+- Golgotha: Lon 35.2297, Lat 31.7784
+
+
+FEATURE 3: Selective City Display
+──────────────────────────────────
+Purpose: Show only the cities relevant to your lesson
+
+Scenario 1: Teaching about Thessalonians
+1. Region: greece
+2. ☐ UNCHECK "Show all cities"
+3. Select ONLY: Thessalonica
+4. Generate
+
+Result: Map shows only Thessalonica (no clutter)
+
+Scenario 2: Paul's Second Journey
+1. Region: europe_pauls_journey
+2. ☑ CHECK "Show all cities" 
+3. Select: Philippi, Thessalonica, Athens, Corinth
+4. Generate
+
+Result: Your 4 cities in RED, others in GRAY (shows route context)
+
+
+FEATURE 4: Multiple Custom Markers
+───────────────────────────────────
+You can add as many custom markers as you need:
+
+Example - Exodus Route:
+1. Add marker: "Goshen" (31.8, 30.6)
+2. Add marker: "Red Sea Crossing" (32.6, 29.9)
+3. Add marker: "Mount Sinai" (34.0, 28.5)
+4. Add marker: "Kadesh Barnea" (34.6, 30.7)
+5. Generate map
+
+All 4 appear as BLUE STARS showing the route
+
+
+═══════════════════════════════════════════════════════════════════════
+7. TIPS FOR TEACHING
+═══════════════════════════════════════════════════════════════════════
+
+TIP 1: Build Maps Progressively
+────────────────────────────────
+Don't show everything at once. Create multiple maps:
+
+Slide 1: Blank map (just geography)
+Slide 2: Add starting city
+Slide 3: Add destination city  
+Slide 4: Add all cities on the journey
+
+This keeps your audience engaged!
+
+
+TIP 2: Use Descriptive Titles
+──────────────────────────────
+Bad: "Map 1"
+Good: "Paul's Journey from Antioch to Jerusalem"
+
+Bad: "Israel"
+Good: "Jesus' Ministry in Galilee"
+
+Titles help your audience know what they're looking at.
+
+
+TIP 3: Limit Highlighted Cities
+────────────────────────────────
+Don't highlight more than 5-7 cities at once
+Too many = confusing and hard to read
+
+If you need more cities, create multiple maps:
+- Map 1: "Paul's First Journey" (4 cities)
+- Map 2: "Paul's Second Journey" (5 cities)
+- Map 3: "Paul's Third Journey" (6 cities)
+
+
+TIP 4: Export Quality
+─────────────────────
+Always use PNG for PowerPoint:
+- PNG = Sharp, clear, perfect for projectors
+- PDF = Better for printing handouts
+
+The maps export at 300 DPI (professional quality)
+
+
+TIP 5: Combine with Other Slides
+─────────────────────────────────
+Effective sequence:
+1. Map slide (where we're talking about)
+2. Photo slide (what it looks like today)
+3. Teaching slide (what happened there)
+4. Application slide (what it means for us)
+
+
+═══════════════════════════════════════════════════════════════════════
+8. TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════════════
+
+PROBLEM: "No module named 'cartopy'"
+─────────────────────────────────────
+SOLUTION: Cartopy didn't install correctly
+Try: pip install cartopy
+OR: conda install -c conda-forge cartopy
+The app will still work without Cartopy, but maps won't be as good.
+
+
+PROBLEM: Cities still show even when checkbox is unchecked
+───────────────────────────────────────────────────────────
+SOLUTION: You probably have cities selected in the list
+To get a blank map:
+1. Uncheck "Show all cities"
+2. Click in the cities list and press Ctrl+A, then click elsewhere to deselect all
+3. Generate map
+
+
+PROBLEM: Can't select multiple cities
+──────────────────────────────────────
+SOLUTION: Hold Ctrl (Windows) or Cmd (Mac) while clicking
+Click first city, then Ctrl+Click second city, etc.
+
+
+PROBLEM: Map looks distorted/stretched
+───────────────────────────────────────
+SOLUTION: This is normal for very large regions (like Roman Empire)
+The Earth is round, flat maps have some distortion
+The app uses the best projection for biblical maps
+
+
+PROBLEM: Custom marker doesn't appear
+──────────────────────────────────────
+SOLUTION: Check the coordinates
+- Make sure longitude/latitude are swapped correctly
+- Ensure the coordinates fall within the region's boundaries
+- Example: For Israel, Lon should be 34-36, Lat should be 29-33
+
+
+PROBLEM: Export button doesn't work
+────────────────────────────────────
+SOLUTION: Generate a map first!
+You must click "Generate Map" before you can export
+
+
+PROBLEM: Text is too small in exported image
+─────────────────────────────────────────────
+SOLUTION: The 300 DPI export is very high quality
+When you insert into PowerPoint, expand the image larger
+The text will remain sharp even when enlarged
+
+
+═══════════════════════════════════════════════════════════════════════
+9. QUICK REFERENCE EXAMPLES
+═══════════════════════════════════════════════════════════════════════
+
+EXAMPLE 1: Life of Jesus
+────────────────────────
+Region: israel_palestine
+Cities: Bethlehem, Nazareth, Capernaum, Jerusalem
+Title: "Key Locations in Jesus' Life"
+Show all cities: ☑ Checked
+Result: Perfect for overview of Jesus' ministry
+
+
+EXAMPLE 2: Paul in Thessalonica
+────────────────────────────────
+Region: greece
+Cities: Thessalonica (only)
+Title: "Paul's Ministry in Thessalonica"
+Show all cities: ☐ Unchecked
+Result: Clean map focusing on one city - great for teaching 1 & 2 Thessalonians
+
+
+EXAMPLE 3: The Exodus
+─────────────────────
+Region: egypt
+Cities: Goshen
+Title: "The Exodus from Egypt"
+Custom markers:
+   - "Red Sea Crossing" (32.6, 29.9)
+   - "Mount Sinai" (34.0, 28.5)
+Show all cities: ☑ Checked
+Result: Shows the journey from Egypt to Sinai
+
+
+EXAMPLE 4: Paul's Second Journey
+─────────────────────────────────
+Region: europe_pauls_journey
+Cities: Philippi, Thessalonica, Berea, Athens, Corinth
+Title: "Paul's Second Missionary Journey (Acts 15-18)"
+Show all cities: ☑ Checked
+Result: Route clearly visible across Greece
+
+
+EXAMPLE 5: Seven Churches of Revelation
+────────────────────────────────────────
+Region: asia_minor
+Cities: Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia, Laodicea
+Title: "The Seven Churches of Revelation"
+Show all cities: ☐ Unchecked
+Result: Only the 7 churches shown - perfect for Revelation 2-3
+
+
+EXAMPLE 6: Abraham's Journey
+─────────────────────────────
+Region: mesopotamia
+Cities: Ur, Haran
+Title: "Abraham's Journey from Ur to Canaan"
+Custom marker: "Canaan (destination)" (35.2, 31.8)
+Show all cities: ☑ Checked
+Result: Shows where Abraham started and where he went
+
+
+EXAMPLE 7: Blank Regional Overview
+───────────────────────────────────
+Region: roman_empire
+Cities: (none selected)
+Title: "The Roman World in the First Century"
+Show all cities: ☐ Unchecked
+Result: Clean map showing extent of Roman Empire - good intro slide
+
+
+EXAMPLE 8: Jerusalem Council
+─────────────────────────────
+Region: asia_minor_israel
+Cities: Antioch, Jerusalem
+Title: "The Jerusalem Council (Acts 15)"
+Show all cities: ☐ Unchecked
+Result: Shows the two cities involved in this important meeting
+
+
+═══════════════════════════════════════════════════════════════════════
+FREQUENTLY ASKED QUESTIONS
+═══════════════════════════════════════════════════════════════════════
+
+Q: Can I add my own cities to the list?
+A: Yes, but requires editing the Python code. Use custom markers instead -
+   they're easier and work just as well.
+
+Q: Can I change the colors?
+A: Highlighted cities are always RED, others GRAY, custom markers BLUE.
+   This ensures consistency and clarity.
+
+Q: How do I make text bigger on the map?
+A: Text size is automatic. For larger text in PowerPoint, enlarge the
+   entire image - it's 300 DPI so it stays sharp.
+
+Q: Can I draw routes between cities?
+A: Not currently. Use custom markers to mark stops along a route.
+
+Q: Will this work on Mac/Linux?
+A: Yes! Python runs on all platforms. Installation steps are similar.
+
+Q: How do I update to newer versions?
+A: Download the new version and run it. Your old maps are saved as
+   PNG/PDF files and won't be affected.
+
+Q: Can I use these maps in my church presentations?
+A: Yes! The maps you create are yours to use freely for teaching,
+   presentations, handouts, etc.
+
+
+═══════════════════════════════════════════════════════════════════════
+KEYBOARD SHORTCUTS
+═══════════════════════════════════════════════════════════════════════
+
+Ctrl+Click (or Cmd+Click on Mac) = Select multiple cities
+Click elsewhere in window = Deselect all cities
+Enter (when title box is focused) = Same as clicking Generate
+
+
+═══════════════════════════════════════════════════════════════════════
+FINAL TIPS FOR SUCCESS
+═══════════════════════════════════════════════════════════════════════
+
+1. Start simple - create a few basic maps first to get comfortable
+2. Experiment with different regions - see what's available
+3. Save your maps with descriptive filenames for easy finding later
+4. Keep a notebook of coordinates for locations you use often
+5. Create a "maps" folder to organize all your exported maps
+6. Practice before your presentation to make sure everything works
+
+
+═══════════════════════════════════════════════════════════════════════
+
+QUESTIONS OR PROBLEMS?
+----------------------
+Check the README.md and INSTALL.txt files included with this application.
+
+
+May this tool bless your teaching ministry! 🙏
+
+═══════════════════════════════════════════════════════════════════════
+                              END OF GUIDE
+═══════════════════════════════════════════════════════════════════════
